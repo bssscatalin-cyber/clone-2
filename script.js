@@ -201,7 +201,7 @@ document.addEventListener('DOMContentLoaded', () => {
   });
 
 
-  const name = "ROLEX";
+  const name = "TONY.JAA";
   let nameText = '';
   let nameIndex = 0;
   let isNameDeleting = false;
@@ -236,8 +236,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
 
   const bioMessages = [
-    "Fu*k Guns.lol & Fakecrime.bio got banned too often, so I created my own.",
-    "\"Hello, World!\""
+    "Tony Jaa as Gunwoo — cold eyes, fearless mind, and unstoppable power. Silent in the dark, dangerous in every fight..",
+    "\"XIT PARA, TONY JAA!\""
   ];
   let bioText = '';
   let bioIndex = 0;
